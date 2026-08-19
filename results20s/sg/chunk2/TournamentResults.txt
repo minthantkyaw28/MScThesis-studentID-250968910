@@ -1,0 +1,16 @@
+Game: SushiGo, Players: 2, Mode: ONE_VS_ALL, TotalGames: 2, GamesPerMatchup: 1
+json/players/timemanagement/sg_20s/stop got 36.50 points. json/players/timemanagement/sg_20s/stop won 46.3% of the 82 games of the tournament. json/players/timemanagement/sg_20s/stop won 46.3% of the 82 games it played during the tournament.
+json/players/timemanagement/sg_20s/stop got a mean score of 44.68.
+json/players/timemanagement/sg_20s/stop won 42.7% of the 82 games against exp-moves.
+
+exp-moves got 45.50 points. exp-moves won 57.3% of the 82 games of the tournament. exp-moves won 57.3% of the 82 games it played during the tournament.
+exp-moves got a mean score of 44.98.
+exp-moves won 53.7% of the 82 games against json/players/timemanagement/sg_20s/stop.
+
+---- Ranking ---- (+/- are standard errors on the mean calculated using a Normal approximation) 
+exp-moves: Win rate 0.55 +/- 0.054	Mean Ordinal 1.43 +/- 0.05
+json/players/timemanagement/sg_20s/stop: Win rate 0.45 +/- 0.054	Mean Ordinal 1.54 +/- 0.06
+
+
+---- Alpha Rank ----  
+

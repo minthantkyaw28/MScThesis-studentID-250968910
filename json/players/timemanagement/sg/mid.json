@@ -1,0 +1,12 @@
+{
+  "class": "players.mcts.TimeManagedMCTSParams",
+  "timeManagement": "MID",
+  "gameBudget": 5000,
+  "budgetType": "BUDGET_TIME",
+  "information": "Information_Set",
+  "avgGameLength": 60.0,
+  "K": 1.0,
+  "midA": 2.5,
+  "midB": 30.0,
+  "midC": 20.0
+}

@@ -1,0 +1,9 @@
+{
+  "class": "players.mcts.TimeManagedMCTSParams",
+  "timeManagement": "EXP_MOVES",
+  "gameBudget": 20000,
+  "budgetType": "BUDGET_TIME",
+  "information": "Information_Set",
+  "avgGameLength": 120,
+  "K": 1.0
+}

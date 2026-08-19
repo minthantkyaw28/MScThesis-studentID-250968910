@@ -1,0 +1,11 @@
+=== Sushi Go STOP @20s (488 games) ===
+  chunk0      42.50 pts /   82 games =  51.8%
+  chunk1      37.50 pts /   82 games =  45.7%
+  chunk2      36.50 pts /   82 games =  44.5%
+  chunk3      36.00 pts /   82 games =  43.9%
+  chunk4      34.00 pts /   80 games =  42.5%
+  chunk5      38.00 pts /   80 games =  47.5%
+  ---------------------------------------------
+  POOLED: 224.50 pts / 488 games
+  WIN RATE = 46.0%  (SE 2.26, 95% CI +/-4.4  ->  41.6-50.4)
+  not sig vs 50%

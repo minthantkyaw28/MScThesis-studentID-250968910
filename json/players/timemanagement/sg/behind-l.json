@@ -1,0 +1,12 @@
+{
+  "class": "players.mcts.TimeManagedMCTSParams",
+  "timeManagement": "BEHIND_L",
+  "gameBudget": 5000,
+  "budgetType": "BUDGET_TIME",
+  "information": "Information_Set",
+  "avgGameLength": 60.0,
+  "K": 1.0,
+  "fBehind": 0.75,
+  "vBehind": 0.6,
+  "lBehind": 3
+}

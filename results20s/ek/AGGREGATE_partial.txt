@@ -1,0 +1,9 @@
+=== Exploding Kittens STOP @20s (PARTIAL, wave 1-2) ===
+  chunk0      35.00 pts /   82 games =  42.7%
+  chunk1      42.00 pts /   82 games =  51.2%
+  chunk2      36.00 pts /   82 games =  43.9%
+  chunk3      45.00 pts /   82 games =  54.9%
+  ---------------------------------------------
+  POOLED: 158.00 pts / 328 games
+  WIN RATE = 48.2%  (SE 2.76, 95% CI +/-5.4  ->  42.8-53.6)
+  not sig vs 50%

@@ -1,0 +1,11 @@
+{
+  "class": "players.mcts.TimeManagedMCTSParams",
+  "timeManagement": "CLOSE",
+  "gameBudget": 5000,
+  "budgetType": "BUDGET_TIME",
+  "information": "Information_Set",
+  "avgGameLength": 60.0,
+  "K": 1.0,
+  "fClose": 1.5,
+  "dClose": 0.8
+}

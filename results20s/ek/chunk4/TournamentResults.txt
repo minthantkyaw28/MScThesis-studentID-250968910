@@ -1,0 +1,16 @@
+Game: ExplodingKittens, Players: 2, Mode: ONE_VS_ALL, TotalGames: 2, GamesPerMatchup: 1
+json/players/timemanagement/ek_20s/stop got 32.00 points. json/players/timemanagement/ek_20s/stop won 40.0% of the 80 games of the tournament. json/players/timemanagement/ek_20s/stop won 40.0% of the 80 games it played during the tournament.
+json/players/timemanagement/ek_20s/stop got a mean score of 1.40.
+json/players/timemanagement/ek_20s/stop won 40.0% of the 80 games against exp-moves.
+
+exp-moves got 48.00 points. exp-moves won 60.0% of the 80 games of the tournament. exp-moves won 60.0% of the 80 games it played during the tournament.
+exp-moves got a mean score of 1.60.
+exp-moves won 60.0% of the 80 games against json/players/timemanagement/ek_20s/stop.
+
+---- Ranking ---- (+/- are standard errors on the mean calculated using a Normal approximation) 
+exp-moves: Win rate 0.60 +/- 0.055	Mean Ordinal 1.40 +/- 0.05
+json/players/timemanagement/ek_20s/stop: Win rate 0.40 +/- 0.055	Mean Ordinal 1.60 +/- 0.05
+
+
+---- Alpha Rank ----  
+

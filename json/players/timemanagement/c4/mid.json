@@ -1,0 +1,12 @@
+{
+  "class": "players.mcts.TimeManagedMCTSParams",
+  "timeManagement": "MID",
+  "gameBudget": 5000,
+  "budgetType": "BUDGET_TIME",
+  "information": "Open_Loop",
+  "avgGameLength": 37.0,
+  "K": 1.3,
+  "midA": 2.5,
+  "midB": 30.0,
+  "midC": 20.0
+}

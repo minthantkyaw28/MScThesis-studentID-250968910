@@ -1,0 +1,11 @@
+=== Love Letter STOP @20s (488 games) ===
+  chunk0      37.00 pts /   82 games =  45.1%
+  chunk1      41.00 pts /   82 games =  50.0%
+  chunk2      26.00 pts /   82 games =  31.7%
+  chunk3      45.00 pts /   82 games =  54.9%
+  chunk4      37.00 pts /   80 games =  46.2%
+  chunk5      33.00 pts /   80 games =  41.2%
+  ---------------------------------------------
+  POOLED: 219.00 pts / 488 games
+  WIN RATE = 44.9%  (SE 2.25, 95% CI +/-4.4  ->  40.5-49.3)
+  SIGNIFICANT vs 50%

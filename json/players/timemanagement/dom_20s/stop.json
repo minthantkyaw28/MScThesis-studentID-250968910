@@ -1,0 +1,11 @@
+{
+  "class": "players.mcts.TimeManagedMCTSParams",
+  "timeManagement": "STOP",
+  "gameBudget": 20000,
+  "budgetType": "BUDGET_TIME",
+  "information": "Information_Set",
+  "avgGameLength": 120,
+  "K": 1.0,
+  "pEarlyStop": 0.9,
+  "fEarlyStop": 5.0
+}

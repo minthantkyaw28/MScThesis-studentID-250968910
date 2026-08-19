@@ -1,0 +1,16 @@
+Game: LoveLetter, Players: 2, Mode: ONE_VS_ALL, TotalGames: 2, GamesPerMatchup: 1
+json/players/timemanagement/ll_20s/stop got 45.00 points. json/players/timemanagement/ll_20s/stop won 54.9% of the 82 games of the tournament. json/players/timemanagement/ll_20s/stop won 54.9% of the 82 games it played during the tournament.
+json/players/timemanagement/ll_20s/stop got a mean score of 5.71.
+json/players/timemanagement/ll_20s/stop won 54.9% of the 82 games against exp-moves.
+
+exp-moves got 37.00 points. exp-moves won 45.1% of the 82 games of the tournament. exp-moves won 45.1% of the 82 games it played during the tournament.
+exp-moves got a mean score of 5.43.
+exp-moves won 45.1% of the 82 games against json/players/timemanagement/ll_20s/stop.
+
+---- Ranking ---- (+/- are standard errors on the mean calculated using a Normal approximation) 
+json/players/timemanagement/ll_20s/stop: Win rate 0.55 +/- 0.055	Mean Ordinal 1.45 +/- 0.05
+exp-moves: Win rate 0.45 +/- 0.055	Mean Ordinal 1.55 +/- 0.05
+
+
+---- Alpha Rank ----  
+

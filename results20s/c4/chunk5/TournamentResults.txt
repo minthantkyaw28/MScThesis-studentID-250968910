@@ -1,0 +1,16 @@
+Game: Connect4, Players: 2, Mode: ONE_VS_ALL, TotalGames: 2, GamesPerMatchup: 1
+json/players/timemanagement/c4_20s/stop got 51.00 points. json/players/timemanagement/c4_20s/stop won 66.3% of the 80 games of the tournament. json/players/timemanagement/c4_20s/stop won 66.3% of the 80 games it played during the tournament.
+json/players/timemanagement/c4_20s/stop got a mean score of 0.28.
+json/players/timemanagement/c4_20s/stop won 61.3% of the 80 games against exp-moves.
+
+exp-moves got 29.00 points. exp-moves won 38.8% of the 80 games of the tournament. exp-moves won 38.8% of the 80 games it played during the tournament.
+exp-moves got a mean score of -0.28.
+exp-moves won 33.8% of the 80 games against json/players/timemanagement/c4_20s/stop.
+
+---- Ranking ---- (+/- are standard errors on the mean calculated using a Normal approximation) 
+json/players/timemanagement/c4_20s/stop: Win rate 0.64 +/- 0.052	Mean Ordinal 1.34 +/- 0.05
+exp-moves: Win rate 0.36 +/- 0.052	Mean Ordinal 1.61 +/- 0.05
+
+
+---- Alpha Rank ----  
+

@@ -1,0 +1,10 @@
+{
+  "class": "players.mcts.TimeManagedMCTSParams",
+  "timeManagement": "UNST",
+  "gameBudget": 5000,
+  "budgetType": "BUDGET_TIME",
+  "information": "Information_Set",
+  "avgGameLength": 60.0,
+  "K": 1.0,
+  "fUnstable": 0.75
+}
